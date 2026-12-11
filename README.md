@@ -25,32 +25,6 @@
 
 ---
 
-### 🚀 Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**🤖 Jobaplayer: Job Application Agent**<br>
-Agent that finds hiring posts, classifies them, and sends my portfolio and resume by DM or email.<br><br>
-`Python` `Selenium` `SQLite` `Flask` `SMTP`<br>
-• Keyword classification and email extraction<br>
-• Duplicate prevention and daily stats dashboard<br>
-🔗 [View repo](https://github.com/Abhipatil0065/Jobaplayer)
-
-</td>
-<td width="50%" valign="top">
-
-**📚 RAG Document Q&A** *(in progress)*<br>
-Ask questions over your own PDFs using embeddings, a vector store, and an LLM.<br><br>
-`Python` `LangChain` `ChromaDB` `OpenAI`<br>
-• Document chunking and retrieval pipeline<br>
-• Answers grounded in source text<br>
-🔗 *Link coming soon*
-
-</td>
-</tr>
-</table>
 
 ---
 
