@@ -6,7 +6,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abhishek-shinde-7121b72b6"><img src="https://img.shields.io/badge/LinkedIn-DCEBFF?style=flat-square&logo=linkedin&logoColor=0A66C2" /></a>
   <a href="https://github.com/Abhipatil0065"><img src="https://img.shields.io/badge/GitHub-E5E7EB?style=flat-square&logo=github&logoColor=24292E" /></a>
   <a href="mailto:shindeabhishek233@gmail.com"><img src="https://img.shields.io/badge/Email-FDE2E0?style=flat-square&logo=gmail&logoColor=D14836" /></a>
 </p>
